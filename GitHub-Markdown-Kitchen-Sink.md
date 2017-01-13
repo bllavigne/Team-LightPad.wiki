@@ -1,5 +1,3 @@
-# GitHub Markdown Kitchen Sink
-
 ###[Source](https://github.com/adamschwartz/github-markdown-kitchen-sink/blob/master/README.md)
 
 A large collection of code samples which have been tested against GitHub's markdown parser... so you don't have to.
