@@ -44,4 +44,11 @@
     </td>
    </tr>
 
+  <tr>
+    <td colspan="2">20 min</td>
+    <td  colspan="10">
+      Setup GitHub Bootcamp prerequisites. Download/install VirtualBox and Ubuntu and setup SSH Keys
+    </td>
+   </tr>
+
 </table>
