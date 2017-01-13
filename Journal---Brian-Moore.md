@@ -31,16 +31,16 @@
   </tr>
   
   <tr>
-    <td colspan="2">7:30-8:15</td>
-    <td colspan="4">
+    <td>7:30-8:15</td>
+    <td colspan="5">
       Reading the Capstone Schedule / Project Information. Sending email to LightPad contact, Venu. 
     </td>
   </tr>
 
 
   <tr>
-    <td colspan="2">8:15-8:45</td>
-    <td colspan="4">
+    <td>8:15-8:45</td>
+    <td colspan="5">
       Getting GitHub set up and spending way too much time setting up my Journal.
     </td>
    </tr>
