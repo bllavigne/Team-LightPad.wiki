@@ -31,7 +31,7 @@
   </tr>
   
   <tr>
-    <td>7:30 8:15</td>
+    <td>7:30to8:30</td>
     <td>
       Reading the Capstone Schedule / Project Information. Sending email to LightPad contact, Venu. 
     </td>
