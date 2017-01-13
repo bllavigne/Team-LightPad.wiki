@@ -1,14 +1,21 @@
 <!-- Copy and paste below to add new entries
--- Months --
+-- Month --
   <tr>
     <td colspan="6"><strong><h2>January</strong></h2></td>
   </tr>
 
--- Days --
+-- Day --
   <tr>
-    <td><strong>[date]</strong></td>
+    <td colspan="6"><strong>1/12/2017</strong></td></tr>
+  <tr>
+
+-- Time --
+  <tr>
+    <td colspan="6"><strong>[date]</strong></td>
+</tr>
+<tr>
     <td><strong>[time]</strong></td>
-    <td colspan="4">
+    <td colspan="5">
 [What I Did]
     </td>
    </tr>
@@ -20,19 +27,21 @@
   </tr>
 
   <tr>
-    <td><strong>1/12/2017</strong></td>
-    <td><strong>7:30-8:15</strong></td>
-    <td colspan="4">
-    Reading the Capstone Schedule / Project Information. Sending email to LightPad contact, Venu. 
+    <td colspan="6"><strong>1/12/2017</strong></td>
+  </tr>
+  
+  <tr>
+    <td>7:30-8:15</td>
+    <td colspan="5">
+      Reading the Capstone Schedule / Project Information. Sending email to LightPad contact, Venu. 
     </td>
-   </tr>
+  </tr>
 
 
   <tr>
-    <td></td>
-    <td><strong>8:15-8:45</strong></td>
-    <td colspan="4">
-    Getting GitHub set up and spending way too much time setting up my Journal.
+    <td>8:15-8:45</td>
+    <td colspan="5">
+      Getting GitHub set up and spending way too much time setting up my Journal.
     </td>
    </tr>
 
