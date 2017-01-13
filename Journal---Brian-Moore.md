@@ -31,7 +31,7 @@
   </tr>
   
   <tr>
-    <td>7:30-8:15</td>
+    <td>7:30 8:15</td>
     <td>
       Reading the Capstone Schedule / Project Information. Sending email to LightPad contact, Venu. 
     </td>
@@ -39,7 +39,7 @@
 
 
   <tr>
-    <td>8:15-8:45</td>
+    <td>8:15 8:45</td>
     <td>
       Getting GitHub set up and spending way too much time setting up my Journal.
     </td>
