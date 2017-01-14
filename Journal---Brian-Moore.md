@@ -51,4 +51,16 @@
     </td>
    </tr>
 
+ <tr style="display:none;">
+    <td colspan="2"><strong>1/14/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+  
+  <tr>
+    <td colspan="2">30 min</td>
+    <td  colspan="10">
+      Set up Windows/Ubuntu dual boot instead. Set up SSH keys and continued on  with bootcamp.
+    </td>
+  </tr>
+
 </table>
