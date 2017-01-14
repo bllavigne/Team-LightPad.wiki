@@ -70,4 +70,10 @@
     </td>
   </tr>
 
+  <tr>
+    <td colspan="2">75 min</td>
+    <td  colspan="10">
+      Reading project instructions regarding Prospectus. Created draft in GitHub wiki. Researched Alexa Skills Kit SDK.  
+    </td>
+  </tr>
 </table>
