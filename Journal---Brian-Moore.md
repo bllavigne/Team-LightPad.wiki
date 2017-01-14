@@ -63,4 +63,11 @@
     </td>
   </tr>
 
+  <tr>
+    <td colspan="2">20 min</td>
+    <td  colspan="10">
+      Completed Bootcamp-Git. <a href="https://i.imgur.com/STtS9Vn.jpg" target="_blank">Image</a> 
+    </td>
+  </tr>
+
 </table>
