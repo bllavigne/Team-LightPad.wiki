@@ -8,7 +8,7 @@ I am an undergrad currently working on completing my Bachelor of Computer Scienc
 
 #### Strengths
 * Proficient at turning manual tasks and into automated tasks.
-* Enjoy learning new approaches or solutions to solve and complete problems.
+* Enjoy learning new approaches or solutions to complete problems or resolve issues.
 * Able to pick up new technologies/languages quickly.
 * Strong experience in professional and technical communication.
 
