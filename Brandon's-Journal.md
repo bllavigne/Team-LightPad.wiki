@@ -1,0 +1,39 @@
+<!-- Copy and paste below to add new entries
+-- Month --
+  <tr>
+    <td colspan="6"><strong><h2>[Month]</strong></h2></td>
+  </tr>
+
+-- Day --
+  <tr style="display:none;">
+    <td colspan="2"><strong>[Day]</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+-- Time --
+  <tr>
+    <td colspan="2">[Time]</td>
+    <td  colspan="10">
+      [Activities]
+    </td>
+   </tr>
+
+-->
+
+<table>
+<!-- Entry 1 -->
+  <tr>
+    <td colspan="6"><strong><h2>Jan</strong></h2></td>
+  </tr>
+  <tr style="display:none;">
+    <td colspan="2"><strong>16</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+  <td colspan="2">60</td>
+  <td  colspan="10">
+      Set up journal. Getting together first email to our contact.
+  </td>
+  </tr>
+</table>
