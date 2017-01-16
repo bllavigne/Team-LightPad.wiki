@@ -6,6 +6,7 @@ I am an undergrad completing my last semester before graduating. Once gratduated
 * Enjoy working with new technologies and applying what I currently know to them. 
 * Understanding of a wide range of languages.
 * Have worked in a professional environment for many years. 
+
 ### Brian Moore
 #### About
 I am an undergrad currently working on completing my Bachelor of Computer Science. I am also an intern at Amway working as a cloud automation developer on their Infrastructure and Operations Design and Architecture team. 
