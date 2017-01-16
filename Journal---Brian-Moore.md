@@ -51,7 +51,7 @@
     </td>
    </tr>
 
- <tr style="display:none;">
+ <tr>
     <td colspan="2"><strong>1/14/2017</strong></td>
     <td colspan="10"><!-- filler --></td>
   </tr>
@@ -74,6 +74,19 @@
     <td colspan="2">75 min</td>
     <td  colspan="10">
       Reading project instructions regarding Prospectus. Created draft in GitHub wiki. Researched Alexa Skills Kit SDK.  
+    </td>
+  </tr>
+
+
+ <tr>
+    <td colspan="2"><strong>1/15/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+  
+  <tr>
+    <td colspan="2">60 min</td>
+    <td  colspan="10">
+      Created Basic AWS Account. Downloaded Alexa and AWS SDK. Started <a href="https://developer.amazon.com/blogs/post/Tx3DVGG0K0TPUGQ/New-Alexa-Skills-Kit-Template:-Step-by-Step-Guide-to-Build-a-Fact-Skill">Amazon Alexa Skills Kit Tutorial</a>. 
     </td>
   </tr>
 </table>
