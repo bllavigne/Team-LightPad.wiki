@@ -33,7 +33,7 @@
   <tr>
   <td colspan="2">60 min</td>
   <td  colspan="10">
-      Create journal / write first email
+      Create journal / read over project description / write first email
   </td>
   </tr>
 </table>
