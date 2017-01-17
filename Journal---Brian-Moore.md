@@ -89,4 +89,16 @@
       Created Basic AWS Account. Downloaded Alexa and AWS SDK. Started <a href="https://developer.amazon.com/blogs/post/Tx3DVGG0K0TPUGQ/New-Alexa-Skills-Kit-Template:-Step-by-Step-Guide-to-Build-a-Fact-Skill">Amazon Alexa Skills Kit Tutorial</a>. 
     </td>
   </tr>
+
+ <tr>
+    <td colspan="2"><strong>1/17/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+  
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Started initial draft to Venu regarding more information for the project. Added more content areas to the prospectus.
+    </td>
+  </tr>
 </table>
