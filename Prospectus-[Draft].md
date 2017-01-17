@@ -19,7 +19,7 @@ I am an undergrad currently working on completing my Bachelor of Computer Scienc
 
 ### Curtis Holden
 #### About
-I am currently working towards completing my final semester of classes, then I just have an internship for a semester before graduating with a degree in Computer Science. I currently work part time at a gas station.I am looking forward to an internship this summer. 
+I am currently working towards completing my final semester of classes, then I just have an internship for a semester before graduating with a degree in Computer Science. I currently work part time at a gas station. I am looking forward to an internship this summer. 
 #### Strengths
 * Love writing code and have knowledge of a number of different languages.
 * Able to learning new languages quickly.
