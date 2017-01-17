@@ -6,6 +6,7 @@ I am an undergrad completing my last semester before graduating. Once gratduated
 * Enjoy working with new technologies and applying what I currently know to them. 
 * Understanding of a wide range of languages.
 * Have worked in a professional environment for many years. 
+### Anticipated Growth Areas
 
 ### Brian Moore
 #### About
@@ -16,6 +17,7 @@ I am an undergrad currently working on completing my Bachelor of Computer Scienc
 * Enjoy learning new approaches or solutions to complete problems or resolve issues.
 * Able to pick up new technologies/languages quickly.
 * Strong experience in professional and technical communication.
+### Anticipated Growth Areas
 
 ### Curtis Holden
 #### About
@@ -24,7 +26,12 @@ I am currently working towards completing my final semester of classes, then I j
 * Love writing code and have knowledge of a number of different languages.
 * Able to learning new languages quickly.
 * Good at learning to work with and manipulate new technologies.
+### Anticipated Growth Areas
 
-## Vaporware
+## Vaporware / Project Description
 ### Goal
-To create an Alexa Skillset skill for Lightpad, so the Lightpad light switch can be controlled from an Amazon Echo or the Alexa (iOS/Android) client.
+To create an Alexa Skillset skill for LightPad, so the LightPad light switch can be controlled from an Amazon Echo or the Alexa (iOS/Android) client.
+### Description of intended features/backlog
+###Anticipated Platform / Tooling
+###Completeness / Correctness
+###Ethical considerations
