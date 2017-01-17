@@ -3,7 +3,7 @@
 
 [Brian's Journal](https://github.com/moorbria/Team-LightPad/wiki/Journal---Brian-Moore)
 
-[Curtis's Journal]()
+[Curtis' Journal]()
 ## Deliverables
 [Prospectus](https://github.com/moorbria/Team-LightPad/wiki/Prospectus-%5BDraft%5D)
 
