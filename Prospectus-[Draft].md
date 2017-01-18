@@ -56,7 +56,7 @@ To create an Alexa Skillset skill for LightPad, so the LightPad light switch can
 * Lightpad Cloud Service
 * Lightpad
 
-### Ethical considerations
+### Ethical Considerations
 * 1.01. Accept full responsibility for their own work.
 * 2.01. Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
 * 6.07. Be accurate in stating the characteristics of software on which they work, avoiding not only false claims but also claims that might reasonably be supposed to be speculative, vacuous, deceptive, misleading, or doubtful.
