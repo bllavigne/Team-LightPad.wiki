@@ -38,8 +38,23 @@ I am currently working towards completing my final semester of classes, then I j
 To create an Alexa Skillset skill for LightPad, so the LightPad light switch can be controlled from an Amazon Echo or the Alexa (iOS/Android) client.
 
 ### Intended Features Backlog
+* Alexa Skills Kit SDK
+  * Colloquialism Support
+  * Alternate Phrasing of Lighting Commands
+  * Stateful Dialog (commands are different depending on current state of device)
+  * Communicate with AWS (Amazon Web Services)
+* AWS communicate with Lightpad Service
+* Lightpad Service communicate with Lightpad to control lights
+* **IF** possible, we could integrate with the Raspberry Pi
+
 
 ### Anticipated Platforms / Tooling
+* Java
+* Amazon Echo/Dot
+* [Alexa Web Testing Tool](https://echosim.io/welcome?next=%2F)
+* AWS
+* Lightpad Cloud Service
+* Lightpad
 
 ### Ethical considerations
 * 1.01. Accept full responsibility for their own work.
