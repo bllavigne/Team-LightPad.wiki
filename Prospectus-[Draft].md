@@ -2,6 +2,7 @@
 ### Brandon LaVinge
 #### About
 I am an undergrad completing my last semester before graduating. Once gratduated I am excited to start working for General Motors this coming Summer. Previously I worked as an intern with Jackson National Life working on QA automation.
+
 #### Strengths
 * Enjoy working with new technologies and applying what I currently know to them. 
 * Understanding of a wide range of languages.
@@ -24,6 +25,7 @@ I am an undergrad currently working on completing my Bachelor of Computer Scienc
 ### Curtis Holden
 #### About
 I am currently working towards completing my final semester of classes, then I just have an internship for a semester before graduating with a degree in Computer Science. I currently work part time at a gas station. I am looking forward to an internship this summer. 
+
 #### Strengths
 * Love writing code and have knowledge of a number of different languages.
 * Able to learning new languages quickly.
@@ -34,6 +36,12 @@ I am currently working towards completing my final semester of classes, then I j
 ## Vaporware / Project Description
 ### Goal
 To create an Alexa Skillset skill for LightPad, so the LightPad light switch can be controlled from an Amazon Echo or the Alexa (iOS/Android) client.
+
 ### Intended Features Backlog
+
 ### Anticipated Platforms / Tooling
+
 ### Ethical considerations
+* 1.01. Accept full responsibility for their own work.
+* 2.01. Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
+* 6.07. Be accurate in stating the characteristics of software on which they work, avoiding not only false claims but also claims that might reasonably be supposed to be speculative, vacuous, deceptive, misleading, or doubtful.
