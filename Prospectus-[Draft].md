@@ -47,11 +47,12 @@ To create an Alexa Skillset skill for LightPad, so the LightPad light switch can
   * Communicate with AWS (Amazon Web Services)
 * AWS communicate with Lightpad Service
 * Lightpad Service communicate with Lightpad to control lights
-* **IF** possible, we could integrate with the Raspberry Pi
+* Raspberry Pi Integration **Time Permitting*
 
 
 ### Anticipated Platforms / Tooling
 * Java
+* Node.js
 * Amazon Echo/Dot
 * Android App -> Alexa Web Services 
 * [Alexa Web Testing Tool](https://echosim.io/welcome?next=%2F)
@@ -62,7 +63,9 @@ To create an Alexa Skillset skill for LightPad, so the LightPad light switch can
 ### Ethical Considerations
 * 1.01. Accept full responsibility for their own work.
 * 2.01. Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
+* 2.03. Use the property of a client or employer only in ways properly authorized, and with the client's or employer's knowledge and consent.
 * 3.07. Strive to fully understand the specifications for software on which they work.
 * 5.09. Ensure that there is a fair agreement concerning ownership of any software, processes, research, writing, or other intellectual property to which a software engineer has contributed.
 * 6.07. Be accurate in stating the characteristics of software on which they work, avoiding not only false claims but also claims that might reasonably be supposed to be speculative, vacuous, deceptive, misleading, or doubtful.
 * 7.04. Review the work of others in an objective, candid, and properly-documented way.
+* 7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
