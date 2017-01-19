@@ -40,7 +40,7 @@
 <!-- Entry 2 -->
   </tr>
   <tr style="display:none;">
-    <td colspan="2"><strong>01/16/2017</strong></td>
+    <td colspan="2"><strong>01/19/2017</strong></td>
     <td colspan="10"></td>
   </tr>
 
