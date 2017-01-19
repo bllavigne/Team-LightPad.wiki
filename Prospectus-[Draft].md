@@ -21,6 +21,7 @@ I am an undergrad currently working on completing my Bachelor of Computer Scienc
 * Strong experience in professional and technical communication.
 
 #### Anticipated Growth Areas
+I hope to gain a better understanding of merge conflict resolutions as well as using branches. I have only ever worked by myself in Git and GitHub and used the 'master' branch. I also would like to learn more about the Alexa Skills SDK to use with my Raspberry Pi at home.
 
 ### Curtis Holden
 #### About
