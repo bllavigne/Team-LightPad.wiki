@@ -121,4 +121,17 @@
       Additions to Prospectus regarding intended features, platforms and tools, as well as adding Ethical Considerations based on <a href="http://www.acm.org/about/se-code#full">ACM Code of Ethics</a>
     </td>
   </tr>
+
+ <tr>
+    <td colspan="2"><strong>1/19/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+  
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Prospectus finalizations
+    </td>
+  </tr>
+
 </table>
