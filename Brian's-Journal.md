@@ -101,4 +101,24 @@
       Started initial draft to Venu regarding more information for the project. Added more content areas to the prospectus.
     </td>
   </tr>
+
+
+ <tr>
+    <td colspan="2"><strong>1/18/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+  
+  <tr>
+    <td colspan="2">10 min</td>
+    <td  colspan="10">
+      Email communication with team regarding Prospectus and contact with Lightpass for in depth project details.
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2">45 min</td>
+    <td  colspan="10">
+      Additions to Prospectus regarding intended features, platforms and tools, as well as adding Ethical Considerations based on <a href="http://www.acm.org/about/se-code#full">ACM Code of Ethics</a>
+    </td>
+  </tr>
 </table>
