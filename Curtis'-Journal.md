@@ -38,8 +38,6 @@
   </tr>
 
 <!-- Entry 2 -->
-  <tr>
-    <td colspan="6"><strong><h2>January</strong></h2></td>
   </tr>
   <tr style="display:none;">
     <td colspan="2"><strong>01/16/2017</strong></td>
