@@ -36,4 +36,39 @@
       Set up journal. Getting together first email to our contact.
   </td>
   </tr>
+-- Day --
+  <tr style="display:none;">
+    <td colspan="2"><strong>01/17/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+-- Time --
+  <tr>
+    <td colspan="2">60 Minutes</td>
+    <td  colspan="10">
+      Downloaded Alexa SDK and starting working through tutorial.  
+    </td>
+   </tr>
+
+-- Day --
+  <tr style="display:none;">
+    <td colspan="2"><strong>01/18/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+-- Time --
+  <tr>
+    <td colspan="2">30 Minutes</td>
+    <td  colspan="10">
+      Added prospectus information. 
+    </td>
+   </tr>
+
+  <tr>
+    <td colspan="2">60 Minutes</td>
+    <td  colspan="10">
+    Began working on Git bootcamp. 
+    </td>
+   </tr>
+
 </table>
