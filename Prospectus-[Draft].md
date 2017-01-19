@@ -9,6 +9,7 @@ I am an undergrad completing my last semester before graduating. Once gratduated
 * Have worked in a professional environment for many years. 
 
 #### Anticipated Growth Areas
+* Looking forward to becoming an expert at Git and team based projects. Utilizing release processes and working on a real life project. I hope to learn how to utilize the Alexa platform for future opportunities. 
 
 ### Brian Moore
 #### About
@@ -52,6 +53,7 @@ To create an Alexa Skillset skill for LightPad, so the LightPad light switch can
 ### Anticipated Platforms / Tooling
 * Java
 * Amazon Echo/Dot
+* Android App -> Alexa Web Services 
 * [Alexa Web Testing Tool](https://echosim.io/welcome?next=%2F)
 * AWS
 * Lightpad Cloud Service
@@ -60,4 +62,7 @@ To create an Alexa Skillset skill for LightPad, so the LightPad light switch can
 ### Ethical Considerations
 * 1.01. Accept full responsibility for their own work.
 * 2.01. Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
+* 3.07. Strive to fully understand the specifications for software on which they work.
+* 5.09. Ensure that there is a fair agreement concerning ownership of any software, processes, research, writing, or other intellectual property to which a software engineer has contributed.
 * 6.07. Be accurate in stating the characteristics of software on which they work, avoiding not only false claims but also claims that might reasonably be supposed to be speculative, vacuous, deceptive, misleading, or doubtful.
+* 7.04. Review the work of others in an objective, candid, and properly-documented way.
