@@ -36,30 +36,8 @@
       Create journal / read over project description / write first email
   </td>
   </tr>
-</table>
--- Month --
-  <tr>
-    <td colspan="6"><strong><h2>[Month]</strong></h2></td>
-  </tr>
 
--- Day --
-  <tr style="display:none;">
-    <td colspan="2"><strong>[Day]</strong></td>
-    <td colspan="10"></td>
-  </tr>
-
--- Time --
-  <tr>
-    <td colspan="2">[Time]</td>
-    <td  colspan="10">
-      [Activities]
-    </td>
-   </tr>
-
--->
-
-<table>
-<!-- Entry 1 -->
+<!-- Entry 2 -->
   <tr>
     <td colspan="6"><strong><h2>January</strong></h2></td>
   </tr>
