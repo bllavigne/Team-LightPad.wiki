@@ -34,7 +34,7 @@ I am currently working towards completing my final semester of classes, then I j
 * Good at learning to work with and manipulate new technologies.
 
 #### Anticipated Growth Areas
-* I'm very interested in the Alexa voice service so I'm looking forward to learning to how to develop new skillsets. I am not overly confident with Git, so it will be nice to become more familiar with collaborating with my partners on there.
+I'm very interested in the Alexa voice service so I'm looking forward to learning to how to develop new skillsets. I am not overly confident with Git, so it will be nice to become more familiar with collaborating with my partners on there.
 
 ## Vaporware / Project Description
 ### Goal
