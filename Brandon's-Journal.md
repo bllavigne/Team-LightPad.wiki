@@ -70,5 +70,18 @@
     Began working on Git bootcamp. 
     </td>
    </tr>
+-- Day --
+  <tr style="display:none;">
+    <td colspan="2"><strong>01/20/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
 
+-- Time --
+  <tr>
+    <td colspan="2">30 Minutes</td>
+    <td  colspan="10">
+     Completed git bootcamp <a href="https://imgur.com/a/N45Uu" target="_blank">Image</a>  
+    </td>
+   </tr>
+<a href="https://i.imgur.com/STtS9Vn.jpg" target="_blank">Image</a> 
 </table>
