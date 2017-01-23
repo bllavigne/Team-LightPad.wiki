@@ -50,4 +50,18 @@
       Edit prospectus
   </td>
   </tr>
+
+<!-- Entry 3 -->
+  </tr>
+  <tr style="display:none;">
+    <td colspan="2"><strong>01/23/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+  <td colspan="2">30 min</td>
+  <td  colspan="10">
+      Start reading / working through Alexa skill tutorial
+  </td>
+  </tr>
 </table>
