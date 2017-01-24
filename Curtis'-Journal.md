@@ -64,4 +64,14 @@
       Start reading / working through Alexa skill tutorial
   </td>
   </tr>
+
+<tr>
+    <td colspan="6"><strong><h2>Total Time</strong></h2></td>
+  </tr>
+
+
+  <tr style="display:none;">
+    <td colspan="2"><strong>6h 5m</strong></td>
+    <td colspan="10"></td>
+  </tr>
 </table>
