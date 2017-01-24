@@ -38,12 +38,6 @@
   </tr>
 
 <!-- Entry 2 -->
-  </tr>
-  <tr style="display:none;">
-    <td colspan="2"><strong>01/19/2017</strong></td>
-    <td colspan="10"></td>
-  </tr>
-
   <tr>
   <td colspan="2">15 min</td>
   <td  colspan="10">
@@ -52,12 +46,6 @@
   </tr>
 
 <!-- Entry 3 -->
-  </tr>
-  <tr style="display:none;">
-    <td colspan="2"><strong>01/23/2017</strong></td>
-    <td colspan="10"></td>
-  </tr>
-
   <tr>
   <td colspan="2">30 min</td>
   <td  colspan="10">
@@ -65,6 +53,7 @@
   </td>
   </tr>
 
+<-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
