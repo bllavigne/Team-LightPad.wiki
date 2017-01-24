@@ -65,7 +65,7 @@
   </td>
   </tr>
 
-<tr>
+  <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
 
