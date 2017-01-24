@@ -71,7 +71,7 @@
 
 
   <tr style="display:none;">
-    <td colspan="2"><strong>6h 5m</strong></td>
+    <td colspan="2"><strong>1h 45m</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
