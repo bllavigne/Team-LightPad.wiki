@@ -122,7 +122,7 @@
     </td>
   </tr>
 
- <tr>
+  <tr>
     <td colspan="2"><strong>1/19/2017</strong></td>
     <td colspan="10"><!-- filler --></td>
   </tr>
@@ -135,12 +135,59 @@
   </tr>
 
   <tr>
+    <td colspan="2"><strong>1/23/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+  
+  <tr>
+    <td colspan="2">30 min</td>
+    <td  colspan="10">
+      Continue AWS Tutorial
+    </td>
+  </tr>
+
+
+  <tr>
+    <td colspan="2"><strong>1/26/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+  
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Research more into LightPad after meeting. Comparing different languages that can be used for AWS programming. More support for Node.js it looks like. 
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Making mock diagram of data flow.
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2"><strong>1/30/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+
+
+  <tr>
+    <td colspan="2">35 min</td>
+    <td  colspan="10">
+      Feasibility study preparation
+    </td>
+  </tr>
+
+<!-- Total Time Below -->
+
+  <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
 
 
   <tr style="display:none;">
-    <td colspan="2"><strong>6h 5m</strong></td>
+    <td colspan="2"><strong>7h 40m</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
