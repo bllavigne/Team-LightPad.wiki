@@ -148,6 +148,19 @@
 
 
   <tr>
+    <td colspan="2"><strong>1/25/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+  
+  <tr>
+    <td colspan="2">60 min</td>
+    <td  colspan="10">
+      Starting preparing for the feasibility study.
+    </td>
+  </tr>
+
+
+  <tr>
     <td colspan="2"><strong>1/26/2017</strong></td>
     <td colspan="10"><!-- filler --></td>
   </tr>
@@ -176,6 +189,19 @@
     <td colspan="2">35 min</td>
     <td  colspan="10">
       Feasibility study preparation
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2"><strong>1/31/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+
+
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Feasibility last minute finalizations.
     </td>
   </tr>
 
