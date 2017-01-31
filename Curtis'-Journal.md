@@ -63,6 +63,19 @@
   </td>
   </tr>
 
+<!-- Entry 4 -->
+  </tr>
+  <tr style="display:none;">
+    <td colspan="2"><strong>01/26/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+  <tr>
+  <td colspan="2">2 hrs</td>
+  <td  colspan="10">
+      Created Alexa skill to control Roku to familiarize myself with skillsets.
+  </td>
+  </tr>
+
 <-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
@@ -70,7 +83,7 @@
 
 
   <tr style="display:none;">
-    <td colspan="2"><strong>1h 45m</strong></td>
+    <td colspan="2"><strong>3h 45m</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
