@@ -41,3 +41,6 @@ Unknown complexity for LightPad
 * Sample of asking Alexa a sample LightPad command
 * Receive the correct response with a Lambda function based on command
 * Some sort of API call to LightPad Cloud
+
+## Feasibility Presentation Link
+[Google Slide](https://docs.google.com/document/d/1wWK4xchDhX6mdkTlF52siausXzkcadSE4K0YiswRnB0/edit?usp=sharing)
