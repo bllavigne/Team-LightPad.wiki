@@ -205,6 +205,19 @@
     </td>
   </tr>
 
+  <tr>
+    <td colspan="2"><strong>2/02/2017</strong></td>
+    <td colspan="10"><!-- filler --></td>
+  </tr>
+
+
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Meeting with client to discuss current sprint.
+    </td>
+  </tr>
+
 <!-- Total Time Below -->
 
   <tr>
@@ -213,7 +226,7 @@
 
 
   <tr style="display:none;">
-    <td colspan="2"><strong>7h 40m</strong></td>
+    <td colspan="2"><strong>9h 10m</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
