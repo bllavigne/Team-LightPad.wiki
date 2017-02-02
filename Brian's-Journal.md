@@ -159,6 +159,10 @@
     </td>
   </tr>
 
+  <tr>
+    <td colspan="12"><strong><h2>February</strong></h2></td>
+  </tr>
+
 
   <tr>
     <td colspan="2"><strong>1/26/2017</strong></td>
