@@ -31,8 +31,8 @@
   </tr>
 
   <tr>
-  <td colspan="2">60 min</td>
-  <td  colspan="10">
+    <td colspan="2">60 min</td>
+    <td  colspan="10">
       Create journal / read over project description / write first email
   </td>
   </tr>
@@ -43,37 +43,52 @@
     <td colspan="2"><strong>01/20/2017</strong></td>
     <td colspan="10"></td>
   </tr>
+
   <tr>
-  <td colspan="2">15 min</td>
-  <td  colspan="10">
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
       Edit prospectus
-  </td>
+    </td>
   </tr>
 
 <!-- Entry 3 -->
   </tr>
-  <tr style="display:none;">
+    <tr style="display:none;">
     <td colspan="2"><strong>01/23/2017</strong></td>
     <td colspan="10"></td>
   </tr>
+
   <tr>
-  <td colspan="2">30 min</td>
-  <td  colspan="10">
+    <td colspan="2">30 min</td>
+    <td  colspan="10">
       Start reading / working through Alexa skill tutorial
-  </td>
+    </td>
   </tr>
 
 <!-- Entry 4 -->
   </tr>
-  <tr style="display:none;">
+    <tr style="display:none;">
     <td colspan="2"><strong>01/26/2017</strong></td>
     <td colspan="10"></td>
   </tr>
+
   <tr>
-  <td colspan="2">2 hrs</td>
-  <td  colspan="10">
+    <td colspan="2">2 hrs</td>
+    <td  colspan="10">
       Created Alexa skill to control Roku to familiarize myself with skillsets.
-  </td>
+    </td>
+  </tr>
+
+<!-- Entry 5 -->
+  <tr>
+    <td colspan="6"><strong><h2>February</strong></h2></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Phone call with Venu to discuss details about project.
+    </td>
   </tr>
 
 <-- Total -->
@@ -81,9 +96,8 @@
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
 
-
   <tr style="display:none;">
-    <td colspan="2"><strong>3h 45m</strong></td>
+    <td colspan="2"><strong>4 hours</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
