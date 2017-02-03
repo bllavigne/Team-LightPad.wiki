@@ -33,7 +33,7 @@
   <tr>
     <td colspan="2">1 hr</td>
     <td  colspan="10">
-      Create journal / read over project description / write first email
+      Create journal / read over project description / write first email.
   </td>
   </tr>
 
@@ -61,7 +61,7 @@
   <tr>
     <td colspan="2">30 min</td>
     <td  colspan="10">
-      Start reading / working through Alexa skill tutorial
+      Start reading / working through Alexa skill tutorial.
     </td>
   </tr>
 
