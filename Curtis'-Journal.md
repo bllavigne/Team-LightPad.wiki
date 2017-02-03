@@ -31,7 +31,7 @@
   </tr>
 
   <tr>
-    <td colspan="2">60 min</td>
+    <td colspan="2">1 hr</td>
     <td  colspan="10">
       Create journal / read over project description / write first email
   </td>
