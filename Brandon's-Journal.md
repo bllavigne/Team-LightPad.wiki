@@ -74,6 +74,12 @@
     <td colspan="2"><strong>01/20/2017</strong></td>
     <td colspan="10"></td>
   </tr>
+ <tr>
+    <td colspan="2">30 Minutes</td>
+    <td  colspan="10">
+     Completed git bootcamp <a href="https://imgur.com/a/N45Uu" target="_blank">Image</a>  
+    </td>
+   </tr>
   <tr style="display:none;">
     <td colspan="2"><strong>01/23/2017</strong></td>
     <td colspan="10"></td>
@@ -87,12 +93,7 @@
     </td>
    </tr>
 
-  <tr>
-    <td colspan="2">30 Minutes</td>
-    <td  colspan="10">
-     Completed git bootcamp <a href="https://imgur.com/a/N45Uu" target="_blank">Image</a>  
-    </td>
-   </tr>
+ 
 
   <tr style="display:none;">
     <td colspan="2"><strong>01/26/2017</strong></td>
