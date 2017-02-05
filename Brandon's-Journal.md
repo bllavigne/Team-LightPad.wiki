@@ -31,7 +31,7 @@
   </tr>
 
   <tr>
-  <td colspan="2">60</td>
+  <td colspan="2">60 Minutes</td>
   <td  colspan="10">
       Set up journal. Getting together first email to our contact.
   </td>
@@ -83,4 +83,16 @@
     </td>
    </tr>
 
+  <tr style="display:none;">
+    <td colspan="2"><strong>01/26/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+
+  <tr>
+    <td colspan="2">30 Minutes</td>
+    <td  colspan="10">
+     Met with Venu to talk about Early development.   
+    </td>
+   </tr>
 </table>
