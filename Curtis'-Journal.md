@@ -97,6 +97,13 @@
     </td>
   </tr>
 
+<!-- Entry 5 -->
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>02/09/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
   <tr>
     <td colspan="2">15 min</td>
     <td  colspan="10">
