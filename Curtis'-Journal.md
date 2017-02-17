@@ -97,13 +97,20 @@
     </td>
   </tr>
 
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Phone call with Venu.
+    </td>
+  </tr>
+
 <-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>4 hours</strong></td>
+    <td colspan="2"><strong>4 hours 15 min</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
