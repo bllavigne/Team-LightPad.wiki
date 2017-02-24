@@ -179,7 +179,7 @@
 
 
   <tr style="display:none;">
-    <td colspan="2"><strong>9h 10m</strong></td>
+    <td colspan="2"><strong>620 Minutes</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
