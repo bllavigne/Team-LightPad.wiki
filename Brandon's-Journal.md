@@ -136,6 +136,18 @@
     </td>
    </tr>
 <tr style="display:none;">
+    <td colspan="2"><strong>02/11/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+
+  <tr>
+    <td colspan="2">60 Minutes</td>
+    <td  colspan="10">
+    Expanded on some of the LightPad requested responses we hope to develop in the future per Venu's request.   
+    </td>
+   </tr>
+<tr style="display:none;">
     <td colspan="2"><strong>02/18/2017</strong></td>
     <td colspan="10"></td>
   </tr>
