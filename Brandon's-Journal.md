@@ -123,4 +123,40 @@
     </td>
    </tr>
 
+<tr style="display:none;">
+    <td colspan="2"><strong>02/09/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+
+  <tr>
+    <td colspan="2">20 Minutes</td>
+    <td  colspan="10">
+     Met with Venu to talk with team.   
+    </td>
+   </tr>
+<tr style="display:none;">
+    <td colspan="2"><strong>02/18/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+
+  <tr>
+    <td colspan="2">60 Minutes</td>
+    <td  colspan="10">
+     Worked on a webpage to read responses from our alexa output and change depending on it's echo'd response.   
+    </td>
+   </tr>
+<tr style="display:none;">
+    <td colspan="2"><strong>02/19/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+
+  <tr>
+    <td colspan="2">120 Minutes</td>
+    <td  colspan="10">
+    Wrote sprint report 1. Worked on a quick presentation for the demo and report for class 
+    </td>
+   </tr>
 </table>
