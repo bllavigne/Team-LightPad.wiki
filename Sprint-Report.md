@@ -1,0 +1,10 @@
+Sprint 1 Report Brandon LaVigne, Brian Moore, Curtis Holden
+
+Intended Progress: With this sprint we intended to have the full control flow between our Alexa app and the LightPad API. We were aiming to have progressed to a simple turn on turn off mechanic with a single nameless light or scene. 
+Progress Reflection: I think despite not hitting our goals like we intended to we did get a lot of progress done. Learning the Alexa Skillset from the ground up took a lot of time and effort for the team to grasp. Since the LightPad API wasn't available we used this time to expand our knowledge and expand the commands we intend to implement. 
+
+Problems Encountered: As hinted above communication was a little bit of a hassle early on. LightPad is fighting some sort of legal issue that is making it difficult to get company information from their website which is currently taken down. We also heard that the API won't be available until at least 6 weeks which is almost the end of the semester, because of this we had to tailor our sprint 1 goals a little bit after hearing of this news and it may cause a change in our overall project goals. 
+
+Projected Progress: We believe we are making progress towards sprint 2. Our intended progress to be made in the future is updating the lambda functions to handle different types of request and continue to support testing with a web page. This will allow us to easily change out the http request to a call to LightPad's API once granted to us. 
+ 
+Conclusion: To conclude although our team hit a few road blocks, largely at fault of LightPad's API, we are making substantial progress in developing on the Alexa Skillset. This new platform has been fun to learn and experiment with. It has opened up new ideas for how we can use these new skills for our own projects or extend it to a project that could benefit from Alexa integration. 
