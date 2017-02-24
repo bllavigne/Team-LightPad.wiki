@@ -171,4 +171,15 @@
     Wrote sprint report 1. Worked on a quick presentation for the demo and report for class 
     </td>
    </tr>
+<!-- Total Time Below -->
+
+  <tr>
+    <td colspan="6"><strong><h2>Total Time</strong></h2></td>
+  </tr>
+
+
+  <tr style="display:none;">
+    <td colspan="2"><strong>9h 10m</strong></td>
+    <td colspan="10"></td>
+  </tr>
 </table>
