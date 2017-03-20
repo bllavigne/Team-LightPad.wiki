@@ -112,9 +112,6 @@
   </tr>
 
 <!-- Entry 7 -->
-  <tr>
-    <td colspan="6"><strong><h2>February</strong></h2></td>
-  </tr>
 
   </tr>
     <tr style="display:none;">
