@@ -97,7 +97,7 @@
     </td>
   </tr>
 
-<!-- Entry 5 -->
+<!-- Entry 6 -->
   </tr>
     <tr style="display:none;">
     <td colspan="2"><strong>02/09/2017</strong></td>
@@ -111,13 +111,49 @@
     </td>
   </tr>
 
+<!-- Entry 7 -->
+  <tr>
+    <td colspan="6"><strong><h2>February</strong></h2></td>
+  </tr>
+
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>02/20/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">2 hrs</td>
+    <td  colspan="10">
+      Research alternative project ideas.
+    </td>
+  </tr>
+
+<!-- Entry 5 -->
+  <tr>
+    <td colspan="6"><strong><h2>February</strong></h2></td>
+  </tr>
+
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/12/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">1 hr</td>
+    <td  colspan="10">
+      Research other project alternatives.
+    </td>
+  </tr>
+
 <-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>4 hours 15 min</strong></td>
+    <td colspan="2"><strong>7 hours 15 min</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
