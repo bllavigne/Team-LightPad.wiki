@@ -144,7 +144,7 @@
     </td>
   </tr>
 
-<-- Total -->
+<!-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
