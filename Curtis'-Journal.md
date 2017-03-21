@@ -196,7 +196,7 @@
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>10 hours 45 min</strong></td>
+    <td colspan="2"><strong>11 hours</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
