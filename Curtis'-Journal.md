@@ -126,7 +126,7 @@
     </td>
   </tr>
 
-<!-- Entry 5 -->
+<!-- Entry 8 -->
   <tr>
     <td colspan="6"><strong><h2>March</strong></h2></td>
   </tr>
@@ -144,13 +144,41 @@
     </td>
   </tr>
 
+<!-- Entry 9 -->
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/18/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">2 hr</td>
+    <td  colspan="10">
+        Work on sprint 2 implementation.
+    </td>
+  </tr>
+
+<!-- Entry 10 -->
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/20/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">1 hr</td>
+    <td  colspan="10">
+        Create sprint 2 slideshow.
+    </td>
+  </tr>
+
 <!-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>7 hours 15 min</strong></td>
+    <td colspan="2"><strong>10 hours 15 min</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
