@@ -138,7 +138,7 @@
   </tr>
 
   <tr>
-    <td colspan="2">1 hr</td>
+    <td colspan="2">1 hr 30 min</td>
     <td  colspan="10">
       Research other project alternatives.
     </td>
@@ -178,7 +178,7 @@
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>10 hours 15 min</strong></td>
+    <td colspan="2"><strong>10 hours 45 min</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
