@@ -171,6 +171,87 @@
     Wrote sprint report 1. Worked on a quick presentation for the demo and report for class 
     </td>
    </tr>
+<!-- Entry 9 -->
+  <tr>
+    <td colspan="6"><strong><h2>March</strong></h2></td>
+  </tr>
+
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/2/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Phone call with Venu to discuss feasibility of API.
+    </td>
+  </tr>
+
+<!-- Entry 10 -->
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/16/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">2 hr</td>
+    <td  colspan="10">
+        Work on sprint 2 implementation.
+    </td>
+  </tr>
+
+<!-- Entry 11 -->
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/19/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">60 minutes</td>
+    <td  colspan="10">
+        Sprint 2 report
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/19/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">60 minutes</td>
+    <td  colspan="10">
+        Sprint 2 report Finalize and upload
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/21/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Phone call with Venu to discuss feasibility of API.
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/23/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Phone call with Venu to discuss feasibility of API.
+    </td>
+  </tr>
 <!-- Total Time Below -->
 
   <tr>
@@ -179,7 +260,7 @@
 
 
   <tr style="display:none;">
-    <td colspan="2"><strong>620 Minutes</strong></td>
+    <td colspan="2"><strong>875 Minutes</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
