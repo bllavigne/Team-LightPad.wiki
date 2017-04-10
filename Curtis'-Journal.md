@@ -190,13 +190,46 @@
     </td>
   </tr>
 
+<!-- Entry 12 -->
+  <tr>
+    <td colspan="6"><strong><h2>April</strong></h2></td>
+  </tr>
+
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/6/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">1 hr</td>
+    <td  colspan="10">
+      Researching / studying ideas from Venu.
+    </td>
+  </tr>
+
+<!-- Entry 13 -->
+
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/9/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">3 hr</td>
+    <td  colspan="10">
+      Working on implementation of sprint 3 and writing of sprint report.
+    </td>
+  </tr>
+
 <!-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>11 hours</strong></td>
+    <td colspan="2"><strong>15 hours</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
