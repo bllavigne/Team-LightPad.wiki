@@ -220,13 +220,28 @@
     </td>
   </tr>
 
+<!-- Entry 14 -->
+
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/10/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">1 hr</td>
+    <td  colspan="10">
+      Working on presentation slideshow.
+    </td>
+  </tr>
+
 <!-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>15 hours</strong></td>
+    <td colspan="2"><strong>16 hours</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
