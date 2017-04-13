@@ -229,9 +229,9 @@
   </tr>
 
   <tr>
-    <td colspan="2">1 hr</td>
+    <td colspan="2">2 hrs</td>
     <td  colspan="10">
-      Working on presentation slideshow.
+      Working on presentation slideshow and poster.
     </td>
   </tr>
 
@@ -241,7 +241,7 @@
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>16 hours</strong></td>
+    <td colspan="2"><strong>17 hours</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
