@@ -216,7 +216,7 @@
   <tr>
     <td colspan="2">3 hr</td>
     <td  colspan="10">
-      Working on implementation of sprint 3 and writing of sprint report.
+      Working on implementation of mock API and writing of sprint report.
     </td>
   </tr>
 
