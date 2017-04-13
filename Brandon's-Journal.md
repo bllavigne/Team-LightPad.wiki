@@ -252,6 +252,88 @@
       Phone call with Venu to discuss feasibility of API.
     </td>
   </tr>
+
+  <tr>
+    <td colspan="2">60 min</td>
+    <td  colspan="10">
+      Phone call with Venu to talk API setup. Database that they work with and explaining NodeJS
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/27/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">15 min</td>
+    <td  colspan="10">
+      Phone call with Venu to discuss feasibility of API.
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>03/23/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+  <tr>
+    <td colspan="6"><strong><h2>April</strong></h2></td>
+  </tr>
+  <tr>
+    <td colspan="2">120 min</td>
+    <td  colspan="10">
+      Learned Socket.io
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/02/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+  <tr>
+    <td colspan="2">120 min</td>
+    <td  colspan="10">
+      Played around with NodeJS, trying to figure out how Lightpad has us working with API
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/03/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+  <tr>
+    <td colspan="2">180 min</td>
+    <td  colspan="10">
+     Implemented local API to connect the commands as Venu has sent us. Hopefully this will be usable for them at lightPad
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/09/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+  <tr>
+    <td colspan="2">120 min</td>
+    <td  colspan="10">
+      Wrote Report and worked on sprint presentation. 
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/10/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+  <tr>
+    <td colspan="2">120 min</td>
+    <td  colspan="10">
+      Created Lightpad Poster!
+    </td>
+  </tr>
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/11/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
 <!-- Total Time Below -->
 
   <tr>
