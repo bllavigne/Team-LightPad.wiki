@@ -260,7 +260,7 @@ Utterances
   <tr>
     <td colspan="2">6 hrs</td>
     <td  colspan="10">
-      Worked out bugs in skillset/lambda function/light webpage, added "floor" functionality and more utterances, made video, worked on talk, got skill working on physical device.
+      Worked out bugs in skillset/lambda function/light webpage, added "floor" functionality and more utterances, made video, worked on talk, and got skill working on physical device.
     </td>
   </tr>
 
