@@ -253,7 +253,7 @@
 Utterances
   </tr>
     <tr style="display:none;">
-    <td colspan="2"><strong>04/25/2017</strong></td>
+    <td colspan="2"><strong>04/24/2017</strong></td>
     <td colspan="10"></td>
   </tr>
 
@@ -264,13 +264,28 @@ Utterances
     </td>
   </tr>
 
+<!-- Entry 16 -->
+Utterances
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/25/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">3 hrs</td>
+    <td  colspan="10">
+      Cleaning up lambda function code, adding help content, testing and removing some utterances being confused with others. Uploading video to youtube/adding to Wiki.
+    </td>
+  </tr>
+
 <!-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>26 hours</strong></td>
+    <td colspan="2"><strong>29 hours</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
