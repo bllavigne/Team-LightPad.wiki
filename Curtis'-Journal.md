@@ -279,6 +279,21 @@ Utterances
     </td>
   </tr>
 
+<!-- Entry 16 -->
+Utterances
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/25/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">3 hrs</td>
+    <td  colspan="10">
+      Worked on talk, cleaned up/commented/tested code, added everything to GitHub, updated cards for display on Alexa app.
+    </td>
+  </tr>
+
 <!-- Total -->
   <tr>
     <td colspan="6"><strong><h2>Total Time</strong></h2></td>
