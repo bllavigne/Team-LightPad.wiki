@@ -234,6 +234,35 @@
       Working on presentation slideshow and poster.
     </td>
   </tr>
+<!-- Entry 15 -->
+
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/20/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">3 hrs</td>
+    <td  colspan="10">
+      Rebuilt skillset and lambda function / worked out bugs in my own account (not able to pull/share from Brian's).
+    </td>
+  </tr>
+
+<!-- Entry 16 -->
+Utterances
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/25/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">6 hrs</td>
+    <td  colspan="10">
+      Worked out bugs in skillset/lambda function/light webpage, added "floor" functionality and more utterances, made video, worked on talk.
+    </td>
+  </tr>
 
 <!-- Total -->
   <tr>
@@ -241,7 +270,7 @@
   </tr>
 
   <tr style="display:none;">
-    <td colspan="2"><strong>17 hours</strong></td>
+    <td colspan="2"><strong>26 hours</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
