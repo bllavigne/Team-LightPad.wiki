@@ -245,7 +245,7 @@
   <tr>
     <td colspan="2">3 hrs</td>
     <td  colspan="10">
-      Rebuilt skillset and lambda function in my own account (not able to pull/share from Brian's) and worked out bugs.
+      Rebuilt skillset and lambda function in my own account so it could be used on actual device (not able to pull/share from Brian's) and worked out bugs.
     </td>
   </tr>
 
