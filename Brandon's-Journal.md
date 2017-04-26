@@ -334,6 +334,62 @@
     <td colspan="2"><strong>04/11/2017</strong></td>
     <td colspan="10"></td>
   </tr>
+
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/20/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">3 hrs</td>
+    <td  colspan="10">
+      Rebuilt skillset and lambda function in my own account so it could be used on actual device (not able to pull/share from Brian's) and worked out bugs.
+    </td>
+  </tr>
+
+<!-- Entry 16 -->
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/24/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">6 hrs</td>
+    <td  colspan="10">
+      Worked out bugs in skillset/lambda function/light webpage, added "floor" functionality and more utterances, made video, worked on talk, and got skill working on physical device.
+    </td>
+  </tr>
+
+<!-- Entry 17 -->
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/25/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">3 hrs</td>
+    <td  colspan="10">
+      Cleaning up lambda function code, adding help content, testing and removing some utterances being confused with others. Uploading video to youtube/adding to Wiki.
+    </td>
+  </tr>
+
+<!-- Entry 18 -->
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/25/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">3 hrs</td>
+    <td  colspan="10">
+      Worked on talk, cleaned up/commented/tested code, added everything to GitHub, updated cards for display on Alexa app.
+    </td>
+</tr>
+
 <!-- Total Time Below -->
 
   <tr>
