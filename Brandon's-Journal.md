@@ -348,6 +348,19 @@
     </td>
   </tr>
 
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/20/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">3 hrs</td>
+    <td  colspan="10">
+     PCEC DAY
+    </td>
+</tr>
+
 <!-- Entry 16 -->
   </tr>
     <tr style="display:none;">
@@ -390,6 +403,19 @@
     </td>
 </tr>
 
+  </tr>
+    <tr style="display:none;">
+    <td colspan="2"><strong>04/25/2017</strong></td>
+    <td colspan="10"></td>
+  </tr>
+
+  <tr>
+    <td colspan="2">3 hrs</td>
+    <td  colspan="10">
+     Capstone Project day
+    </td>
+</tr>
+
 <!-- Total Time Below -->
 
   <tr>
@@ -398,7 +424,7 @@
 
 
   <tr style="display:none;">
-    <td colspan="2"><strong>875 Minutes</strong></td>
+    <td colspan="2"><strong>34 Hours</strong></td>
     <td colspan="10"></td>
   </tr>
 </table>
